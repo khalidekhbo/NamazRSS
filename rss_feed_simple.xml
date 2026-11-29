@@ -3,7 +3,7 @@
   <channel>
     <title>Namaz Times</title>
     <link>https://www.aayatun.com/</link>
-    <description>Daily Namaz timings for Dhaka. Updated: 2026-11-29 04:33:49 PM</description>
+    <description>Daily Namaz timings for Dhaka. Updated: 2026-11-29 10:50:37 PM</description>
     <item>
       <title>Fajr</title>
       <link>https://www.aayatun.com/11/114</link>
@@ -13,7 +13,7 @@
     <item>
       <title>Sunrise</title>
       <link>https://sunnah.com/tirmidhi:586</link>
-      <description> Time : 06:22 AM.</description>
+      <description> Time : 06:23 AM.</description>
       <guid>simple-namaz-sunrise-2026-11-29</guid>
     </item>
     <item>
@@ -25,7 +25,7 @@
     <item>
       <title>Asr</title>
       <link>https://sunnah.com/bukhari:574</link>
-      <description> Time : 02:50 PM.</description>
+      <description> Time : 02:51 PM.</description>
       <guid>simple-namaz-asr-2026-11-29</guid>
     </item>
     <item>
@@ -43,7 +43,7 @@
     <item>
       <title>Isha</title>
       <link>https://sunnah.com/bukhari:615</link>
-      <description> Time : 06:30 PM.</description>
+      <description> Time : 06:31 PM.</description>
       <guid>simple-namaz-isha-2026-11-29</guid>
     </item>
     <item>
@@ -67,7 +67,7 @@
     <item>
       <title>Lastthird</title>
       <link>https://www.aayatun.com/51/18</link>
-      <description> Time : 01:58 AM.</description>
+      <description> Time : 01:59 AM.</description>
       <guid>simple-namaz-lastthird-2026-11-29</guid>
     </item>
   </channel>
