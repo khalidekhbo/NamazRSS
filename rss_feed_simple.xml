@@ -3,7 +3,7 @@
   <channel>
     <title>Namaz Times</title>
     <link>https://www.aayatun.com/</link>
-    <description>Daily Namaz timings for Dhaka. Updated: 2026-12-01 04:57:53 AM</description>
+    <description>Daily Namaz timings for Dhaka. Updated: 2026-12-01 11:30:31 PM</description>
     <item>
       <title>Fajr</title>
       <link>https://www.aayatun.com/11/114</link>
@@ -19,7 +19,7 @@
     <item>
       <title>Dhuhr</title>
       <link>https://sunnah.com/tirmidhi:161</link>
-      <description> Time : 11:47 AM.</description>
+      <description> Time : 11:48 AM.</description>
       <guid>simple-namaz-dhuhr-2026-12-01</guid>
     </item>
     <item>
@@ -55,7 +55,7 @@
     <item>
       <title>Midnight</title>
       <link>https://www.aayatun.com/73/2</link>
-      <description> Time : 11:47 PM.</description>
+      <description> Time : 11:48 PM.</description>
       <guid>simple-namaz-midnight-2026-12-01</guid>
     </item>
     <item>
@@ -67,7 +67,7 @@
     <item>
       <title>Lastthird</title>
       <link>https://www.aayatun.com/51/18</link>
-      <description> Time : 01:59 AM.</description>
+      <description> Time : 02:00 AM.</description>
       <guid>simple-namaz-lastthird-2026-12-01</guid>
     </item>
   </channel>
